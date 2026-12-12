@@ -61,6 +61,21 @@ I'm a Software Industry & Multimedia student at **Alexandria National University
 - **IBM SkillsBuild**: Data Fundamentals
 - **UI/UX Design Training**: National Telecommunication Institute (NTI)
 
+  ---
+
+## 📈 GitHub Metrics
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=OmniaAhmed66&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Omnia's GitHub Stats" />
+    </td>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmniaAhmed66&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 📫 Let's Connect
