@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Data Analyst | Software Industry & Multimedia Student</b><br>
-  Python • SQL • Data Cleaning • EDA • Visualization
+  Python • SQL • Power BI • Tableau • Data Cleaning • EDA • Visualization
 </p>
 
 <p align="center">
@@ -26,6 +26,7 @@ I'm a Software Industry & Multimedia student at **Alexandria National University
 - 📊 **Data Analysis:** Data cleaning, feature engineering, EDA, KPI reporting, and customer segmentation
 - 🗄️ **SQL & Databases:** Star-schema design, JOINs, CTEs, stored procedures, and views in SQL Server
 - 🐍 **Python:** OOP-based analytics workflows with Pandas, NumPy, Matplotlib, and Seaborn
+- 📈 **BI & Dashboards:** Data visualization and reporting with Power BI and Tableau
 - 🎓 **Currently:** Data Analysis Trainee at **Digital Egypt Pioneers Initiative (DEPI)**
 
 ---
@@ -36,7 +37,7 @@ I'm a Software Industry & Multimedia student at **Alexandria National University
 |---|---|
 | **Languages** | `Python` `SQL (T-SQL)` `Java` `Bash` `PHP` `JavaScript` |
 | **Data Analysis** | `Pandas` `NumPy` `EDA` `Customer Segmentation (RFM)` |
-| **Visualization** | `Matplotlib` `Seaborn` `Power BI` `Tableau` |
+| **Visualization & BI** | `Power BI` `Tableau` `Matplotlib` `Seaborn` |
 | **Databases** | `SQL Server` `MySQL` `Database Design` `Stored Procedures` `Views` |
 | **Tools** | `Git` `GitHub` `Jupyter Notebook` `Microsoft Excel` `draw.io` |
 
@@ -46,9 +47,9 @@ I'm a Software Industry & Multimedia student at **Alexandria National University
 
 | Project | Description | Tech |
 |---|---|---|
-| **Retail Sales Analysis** | OOP-based workflow that cleans the Superstore dataset, engineers features, and answers 12 business questions with KPI summaries and visual reports | `Python` `Pandas` `Matplotlib` |
-| **RFM Customer Segmentation** | Scores and segments customers into Champions, Loyal, At Risk, and Lost | `Python` `Pandas` `Seaborn` |
-| **Central Superstore – SQL Database** | Relational sales database with fact/dimension tables, plus queries, stored procedures, and views for reusable reporting | `SQL Server` `T-SQL` |
+| [**Retail Sales Analysis**](https://github.com/OmniaAhmed66/retail-sales-analysis) | OOP-based workflow that cleans the Superstore dataset, engineers features, and answers 12 business questions with KPI summaries and visual reports | `Python` `Pandas` `Matplotlib` |
+| [**RFM Customer Segmentation**](https://github.com/OmniaAhmed66/RFM-Customer-Segmentation) | Scores and segments customers into Champions, Loyal, At Risk, and Lost | `Python` `Pandas` `Seaborn` |
+| [**Central Superstore – SQL Database**](https://github.com/OmniaAhmed66/Central-Superstore-Data-Warehouse-Business-Analytics) | Relational sales database with fact/dimension tables, plus queries, stored procedures, and views for reusable reporting | `SQL Server` `T-SQL` |
 | [**File Auditor & Backup Tool**](https://github.com/OmniaAhmed66/File-Auditor-Backup-Tool) | Linux CLI tool (team of 2) that audits directories and backs up readable files | `Bash` `Git` |
 | [**School Management System**](https://github.com/Ahmed-SIM/School_Management_System) | Team-based Java system applying OOP; I built the Admin and Timetable modules | `Java` `OOP` |
 
